@@ -1,0 +1,231 @@
+{
+ "top": "Deliver a cloud-hosted web application that meets stated functional, security, availability and cost requirements",
+ "nonrecurrent": [
+  {
+   "id": "N1",
+   "name": "Analyse requirements and constraints",
+   "phase": "analyse",
+   "enabled_by": [
+    "R16"
+   ]
+  },
+  {
+   "id": "N2",
+   "name": "Design network placement and reachability",
+   "phase": "design",
+   "enabled_by": [
+    "R1",
+    "R2",
+    "R3",
+    "R10",
+    "R13"
+   ],
+   "mental_model": "reachability"
+  },
+  {
+   "id": "N3",
+   "name": "Design identity and access",
+   "phase": "design",
+   "enabled_by": [
+    "R6",
+    "R7",
+    "R8"
+   ],
+   "mental_model": "identity"
+  },
+  {
+   "id": "N4",
+   "name": "Design for elasticity and resilience",
+   "phase": "design",
+   "enabled_by": [
+    "R9",
+    "R10",
+    "R11",
+    "R12"
+   ],
+   "mental_model": "resilience"
+  },
+  {
+   "id": "N5",
+   "name": "Implement the design reproducibly",
+   "phase": "implement",
+   "enabled_by": [
+    "R4",
+    "R5",
+    "R14"
+   ]
+  },
+  {
+   "id": "N6",
+   "name": "Verify requirements and troubleshoot across layers",
+   "phase": "verify",
+   "enabled_by": [
+    "R15"
+   ],
+   "mental_model": "all"
+  },
+  {
+   "id": "N7",
+   "name": "Evaluate, price and justify alternatives",
+   "phase": "justify",
+   "enabled_by": [
+    "R16"
+   ],
+   "mental_model": "cost"
+  }
+ ],
+ "recurrent": [
+  {
+   "id": "R1",
+   "name": "Plan address space and subnets (CIDR)",
+   "model_kinds": [
+    "vpc",
+    "subnet"
+   ],
+   "part_task_candidate": true
+  },
+  {
+   "id": "R2",
+   "name": "Configure routing, gateways and NAT",
+   "model_kinds": [
+    "igw",
+    "rt",
+    "route",
+    "assoc",
+    "nat_gw",
+    "nat_inst",
+    "s3_endpoint"
+   ]
+  },
+  {
+   "id": "R3",
+   "name": "Write and read firewall (security-group) rules",
+   "model_kinds": [
+    "sg",
+    "ingress"
+   ],
+   "part_task_candidate": true
+  },
+  {
+   "id": "R4",
+   "name": "Launch and size compute instances",
+   "model_kinds": [
+    "instance",
+    "inst_sg",
+    "itype"
+   ]
+  },
+  {
+   "id": "R5",
+   "name": "Install and configure the web server and health endpoint",
+   "model_kinds": [
+    "serves",
+    "health"
+   ]
+  },
+  {
+   "id": "R6",
+   "name": "Call cloud services from application code (SDK)",
+   "model_kinds": [
+    "app_db",
+    "app_put",
+    "app_presign"
+   ]
+  },
+  {
+   "id": "R7",
+   "name": "Write and read IAM policies, roles and instance profiles",
+   "model_kinds": [
+    "role",
+    "allow",
+    "profile",
+    "lt_profile"
+   ],
+   "part_task_candidate": true
+  },
+  {
+   "id": "R8",
+   "name": "Configure object storage and bucket access",
+   "model_kinds": [
+    "bucket",
+    "bucket_allow_cf"
+   ]
+  },
+  {
+   "id": "R9",
+   "name": "Provision and connect a managed database",
+   "model_kinds": [
+    "rds",
+    "db_subnet",
+    "rds_sg"
+   ]
+  },
+  {
+   "id": "R10",
+   "name": "Configure load balancer, listeners and target groups",
+   "model_kinds": [
+    "alb",
+    "alb_subnet",
+    "alb_sg",
+    "listener",
+    "tg",
+    "tg_target"
+   ]
+  },
+  {
+   "id": "R11",
+   "name": "Build machine images and launch templates",
+   "model_kinds": [
+    "ami",
+    "lt",
+    "lt_sg",
+    "lt_public"
+   ]
+  },
+  {
+   "id": "R12",
+   "name": "Configure auto scaling groups and policies",
+   "model_kinds": [
+    "asg",
+    "asg_subnet",
+    "asg_tg",
+    "scale_policy"
+   ]
+  },
+  {
+   "id": "R13",
+   "name": "Configure a content delivery distribution",
+   "model_kinds": [
+    "cf",
+    "cf_oac"
+   ]
+  },
+  {
+   "id": "R14",
+   "name": "Author infrastructure-as-code templates",
+   "model_kinds": []
+  },
+  {
+   "id": "R15",
+   "name": "Run layer-appropriate probes (HTTP, port, credential, log checks)",
+   "model_kinds": []
+  },
+  {
+   "id": "R16",
+   "name": "Estimate costs with a pricing calculator",
+   "model_kinds": []
+  }
+ ],
+ "temporal_order": [
+  "N1",
+  "N2|N3|N4",
+  "N5",
+  "N6",
+  "N7"
+ ],
+ "sources": [
+  "Course learning outcomes, stage briefs and student-reported challenge themes in the published account of the reference course",
+  "Provider documentation semantics encoded in the executable model (reachability, IAM evaluation, load-balancer and database subnet-group constraints)",
+  "4C/ID classification rules for recurrent versus non-recurrent constituent skills (van Merrienboer & Kirschner)"
+ ]
+}

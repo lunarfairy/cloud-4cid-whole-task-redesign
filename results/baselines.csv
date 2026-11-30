@@ -1,0 +1,8 @@
+baseline,chain,K,P1,P2,A0,A1,A2,new_elements,new_skills,premature,mono,maxstep
+Original stage ladder,base|ami+data+net|cdn+elastic+lb+objid+objread+private,3,19.0,25.0,5-14-31,5-11-19,5-12-25,34,5,1,True,17.0
+Blueprint,base|lb+objid|data+net|ami+elastic|cdn+objread+private,5,12.0,12.0,5-15-23-25-31,5-10-12-10-11,5-12-12-8-6,20,4,0,True,10.0
+Original with Stage 3 split (four stages),base|ami+data+net|elastic+lb|cdn+objid+objread+private,4,13.0,19.0,5-14-25-31,5-11-13-13,5-12-19-11,23,5,1,True,11.0
+Original with Stage 3 split (five stages),base|ami+data+net|elastic+lb|objid+objread|cdn+private,5,13.0,19.0,5-14-25-30-31,5-11-13-12-11,5-12-19-6-6,23,5,1,True,11.0
+"Split, image moved to scaling class (five stages)",base|data+net|ami+elastic+lb|objid+objread|cdn+private,5,15.0,19.0,5-14-25-30-31,5-11-15-12-11,5-12-19-6-6,24,4,0,True,11.0
+Balanced novelty (five stages),net|lb|private|ami+cdn+elastic|data+objid+objread,5,13.0,14.0,11-23-24-26-31,11-12-6-11-13,11-14-8-9-8,14,5,0,True,12.0
+Smallest raw-interactivity step (five stages),objid|lb|data+net|ami+cdn+elastic+private|objread,5,12.0,12.0,6-15-23-26-31,6-10-12-11-11,6-12-12-11-3,23,6,0,True,9.0

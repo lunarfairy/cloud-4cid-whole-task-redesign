@@ -1,0 +1,109 @@
+{
+ "bank_near": 1440,
+ "bank_far": 839,
+ "bank_near_families": 624,
+ "bank_far_families": 177,
+ "far_categories": {
+  "heldout_key_element": 511,
+  "heldout_requirement": 281,
+  "key_effect_changes": 47
+ },
+ "far_reqs": {
+  "put": 181,
+  "egress": 161,
+  "least": 132,
+  "egress_ha": 120,
+  "storage_endpoint": 113,
+  "read": 84,
+  "edge_only_reads": 48
+ },
+ "v1_style_far_survival": [
+  160,
+  686
+ ],
+ "key_op_unique_among_options": 0,
+ "n_pairs": 11,
+ "pairs_same_key_kind": 0,
+ "pairs_shared_family": 0,
+ "pair_ei_absdiff_mean": 0.64,
+ "forms": {
+  "near_A": {
+   "n": 11,
+   "reqs": 11,
+   "models": {
+    "reachability": 5,
+    "identity": 3,
+    "resilience": 2,
+    "cost": 1
+   },
+   "ei_mean": 13.91,
+   "ei_range": [
+    3,
+    30
+   ],
+   "key_edit": 4,
+   "key_layers": {
+    "compute": 5,
+    "network": 2,
+    "identity": 1,
+    "data": 1,
+    "delivery": 1,
+    "security": 1
+   },
+   "same_layer_distractors_mean": 3.0,
+   "families": 11
+  },
+  "near_B": {
+   "n": 11,
+   "reqs": 11,
+   "models": {
+    "reachability": 5,
+    "identity": 3,
+    "resilience": 2,
+    "cost": 1
+   },
+   "ei_mean": 14.18,
+   "ei_range": [
+    3,
+    31
+   ],
+   "key_edit": 3,
+   "key_layers": {
+    "network": 4,
+    "compute": 3,
+    "data": 2,
+    "identity": 1,
+    "delivery": 1
+   },
+   "same_layer_distractors_mean": 3.0,
+   "families": 11
+  },
+  "far_post": {
+   "n": 10,
+   "reqs": 7,
+   "models": {
+    "identity": 6,
+    "reachability": 2,
+    "resilience": 2
+   },
+   "ei_mean": 13.2,
+   "ei_range": [
+    3,
+    30
+   ],
+   "key_edit": 5,
+   "key_layers": {
+    "network": 6,
+    "data": 3,
+    "identity": 1
+   },
+   "same_layer_distractors_mean": 3.0,
+   "families": 10
+  }
+ },
+ "far_form_categories": {
+  "heldout_requirement": 5,
+  "heldout_key_element": 4,
+  "key_effect_changes": 1
+ }
+}

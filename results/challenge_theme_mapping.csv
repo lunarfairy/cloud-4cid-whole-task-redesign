@@ -1,0 +1,8 @@
+theme,occ,reqs,max_ei
+Accessing resources behind a load balancer under security constraints,39,web+db+put,26
+SDK coding for upload and retrieval,33,put+read,31
+IAM roles for instance and bucket access,17,put+least,19
+"Auto scaling, scaling policies, target groups, monitoring",13,elastic+targets+multi_az,19
+Presigned URL for bucket access,9,read,31
+Private-subnet web server access through NAT,6,admin+egress,16
+Query escaping and instance-to-database connection,6,db,15

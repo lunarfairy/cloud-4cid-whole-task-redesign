@@ -1,0 +1,11 @@
+seq,stage,added,n_elements,n_reqs,raw,A1,A2,new_elements,new_skills,inert,func_peak,prot_peak,argmax_req,layers
+original,S1,base,7,4,5,5,5,7,3,0,5,1,web,3
+original,S2,ami+data+net,30,6,14,11,12,23,5,8,14,1,db,5
+original,S3,cdn+elastic+lb+objid+objread+private,57,14,31,19,25,34,5,0,31,5,read,7
+original,S4,resilient,57,15,31,11,2,1,0,0,31,5,read,7
+blueprint,TC1,base,7,4,5,5,5,7,3,0,5,1,web,3
+blueprint,TC2,lb+objid,22,7,15,10,12,16,4,0,15,3,web,4
+blueprint,TC3,data+net,42,9,23,12,12,20,3,3,23,3,web,5
+blueprint,TC4,ami+elastic,48,11,25,10,8,15,2,3,25,3,web,5
+blueprint,TC5,cdn+objread+private,57,14,31,11,6,13,1,0,31,5,read,7
+blueprint,TC6,resilient,57,15,31,11,2,1,0,0,31,5,read,7

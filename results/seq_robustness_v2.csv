@@ -1,0 +1,25 @@
+group,condition,K_star,selected,same_as_blueprint,sel_P1,sel_P2,bp_P1,bp_P2,regret_P1,regret_P2,bp_in_c1c3,survivors_by_K,orig_P1,orig_P2,orig_weak_pct,orig_strict_pct
+Reference,Canonical operationalisation,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,25.0,43.0,37.7
+Schema acquisition,Delayed acquisition (two exposures),4,lb|ami+elastic+objid|data+net|cdn+objread+private,False,17.0,17.0,18.0,20.0,4.0,6.0,False,0/25/0/0,27.0,31.0,53.8,51.3
+Schema acquisition,Partial acquisition (half credit per chunked element),4,cdn+lb|data+net|ami+elastic+objid|objread+private,False,21.0,17.0,21.0,17.5,0.0,1.0,False,0/75/0/0,25.0,28.0,83.7,74.7
+Schema acquisition,Integrated chunks by co-occurrence cover,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,25.0,43.0,37.7
+Interactivity measure,Two-error interactivity sets,5,base|lb+objid|net|ami+elastic|cdn+data+objread+private,False,12.0,12.0,13.0,12.0,1.0,0.0,False,0/0/2/46,21.0,27.0,43.5,38.3
+Interactivity measure,Resource grain instead of fact grain,3,net|data+lb+objid|ami+cdn+elastic+objread+private,False,10.0,7.0,10.0,7.0,0.0,2.0,False,12/21/30/392,12.0,12.0,52.9,46.4
+Error operators,Without neighbouring-port errors,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,25.0,43.0,37.7
+Error operators,Without wildcard-policy errors,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,25.0,43.0,37.7
+Error operators,With wrong-reference errors,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,25.0,43.0,37.7
+Task parameters,Parameter draw 1,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/32/307,19.0,25.0,43.0,38.0
+Task parameters,Parameter draw 2,4,net|data+lb|ami+cdn+elastic+objid|objread+private,False,12.0,14.0,12.0,12.0,0.0,0.0,True,0/30/16/209,19.0,25.0,41.3,36.8
+Task parameters,Parameter draw 3,4,net|data+lb|ami+cdn+elastic+objid|objread+private,False,12.0,14.0,12.0,12.0,0.0,0.0,True,0/30/16/209,19.0,25.0,41.3,36.8
+Task parameters,Parameter draw 4,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,13.0,12.0,13.0,0.0,0.0,True,0/0/32/322,19.0,25.0,43.0,38.0
+Task parameters,Parameter draw 5,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,13.0,12.0,13.0,0.0,0.0,True,0/0/16/221,19.0,25.0,41.3,36.8
+Task parameters,Parameter draw 6,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,13.0,12.0,13.0,0.0,0.0,True,0/0/28/307,19.0,25.0,43.0,37.7
+Task parameters,Parameter draw 7,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,25.0,43.0,37.7
+Task parameters,Parameter draw 8,5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,13.0,12.0,13.0,0.0,0.0,True,0/0/28/307,19.0,25.0,43.0,37.7
+Criteria,"Image-check requirement, C2 kept",5,base|lb+objid|data+net|ami+elastic|cdn+objread+private,True,12.0,12.0,12.0,12.0,0.0,0.0,True,0/0/28/292,19.0,21.0,39.1,36.3
+Criteria,"Image-check requirement, C2 dropped",4,ami|lb+objid|data+net|cdn+elastic+objread+private,False,12.0,12.0,12.0,12.0,0.0,0.0,True,0/18/656/4910,19.0,21.0,39.1,36.3
+Criteria,C2 dropped,3,net|ami+lb+objid|cdn+data+elastic+objread+private,False,12.0,14.0,12.0,12.0,0.0,0.0,True,8/9/436/3784,19.0,25.0,43.0,37.7
+Criteria,C2 and C3 before C1,3,net|data+lb+objid|ami+cdn+elastic+objread+private,False,14.0,14.0,12.0,12.0,0.0,0.0,True,6/0/28/292,19.0,25.0,43.0,37.7
+Criteria,C1 tolerance +1 chunk,5,base|lb+objid|ami+elastic|data+net|cdn+objread+private,False,13.0,12.0,12.0,12.0,0.0,0.0,True,0/0/96/826,19.0,25.0,43.0,37.7
+Criteria,C1 tolerance +2 chunks,3,net|data+lb+objid|ami+cdn+elastic+objread+private,False,14.0,14.0,12.0,12.0,0.0,0.0,True,20/213/1757/5700,19.0,25.0,43.0,37.7
+Criteria,Base task fixed as first class,3,base|ami+elastic+lb+objid|cdn+data+net+objread+private,False,17.0,17.0,12.0,12.0,0.0,0.0,True,1/0/20/235,19.0,25.0,43.0,37.7
